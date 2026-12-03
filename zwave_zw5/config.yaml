@@ -1,4 +1,4 @@
-version: 1.10.0
+version: 1.11.0
 slug: zwave_zw5
 name: Z-Wave · ZW-5
 description: Official Z-Wave JS app for dongle ZW-5 (10.100.60.15) — резерв

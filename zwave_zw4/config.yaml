@@ -1,4 +1,4 @@
-version: 1.10.0
+version: 1.11.0
 slug: zwave_zw4
 name: Z-Wave · ZW-4
 description: Official Z-Wave JS app for dongle ZW-4 (10.100.60.14) — резерв

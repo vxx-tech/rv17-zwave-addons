@@ -1,4 +1,4 @@
-version: 1.10.0
+version: 1.11.0
 slug: zwave_zw1
 name: Z-Wave · ZW-1 Living
 description: Official Z-Wave JS app for dongle ZW-1 Living (10.100.60.11) — Living
